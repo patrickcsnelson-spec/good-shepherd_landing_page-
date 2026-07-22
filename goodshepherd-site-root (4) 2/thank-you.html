@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You — Good Shepherd Smokehouse</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .thanks-wrap { min-height: 70vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: clamp(var(--space-10),8vw,var(--space-20)) var(--space-5); }
+    .thanks-card { max-width: 620px; }
+    .thanks-card .eyebrow { display: inline-block; margin-bottom: var(--space-4); }
+    .thanks-card h1 { font-family: var(--font-display); font-size: clamp(2.2rem,6vw,3.4rem); line-height: 1.05; color: var(--color-text); margin: 0 0 var(--space-4); }
+    .thanks-card h1 em { font-style: normal; color: var(--color-ember); }
+    .thanks-card p { color: var(--color-text-muted); font-size: var(--text-md); max-width: 50ch; margin: 0 auto var(--space-6); }
+    .thanks-actions { display: flex; gap: var(--space-3); justify-content: center; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <main class="thanks-wrap">
+    <div class="thanks-card" data-reveal>
+      <span class="eyebrow">Order Received</span>
+      <h1>Thank you &mdash; your <em>payment</em> went through.</h1>
+      <p>We've received your order and payment. Patrick will reach out shortly to confirm your pickup or delivery time. Remember: take-out and family packs need 48 hours' notice, and we smoke everything to order.</p>
+      <div class="thanks-actions">
+        <a href="/" class="btn">Back to Home</a>
+        <a href="mailto:info@goodshepherdsmokehouse.net" class="btn btn--ghost">Email Us</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    document.querySelectorAll('[data-reveal]').forEach(function (el) { el.classList.add('in'); });
+  </script>
+</body>
+</html>
